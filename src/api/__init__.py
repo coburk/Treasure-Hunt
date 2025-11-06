@@ -1,0 +1,1 @@
+# FastAPI web service for treasure hunt application

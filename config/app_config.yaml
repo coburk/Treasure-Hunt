@@ -1,0 +1,59 @@
+# API Configuration
+api:
+  host: localhost
+  port: 8000
+  debug: true
+  title: "Treasure Hunt T-SQL Learning Platform"
+  description: "An interactive platform for learning MSSQL T-SQL through treasure discovery"
+
+# Database Configuration
+database:
+  driver: "ODBC Driver 17 for SQL Server"
+  connection_pool_size: 5
+  max_overflow: 10
+  echo: false
+
+# Logging Configuration
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# Student Progress Configuration
+progress:
+  enable_hints: true
+  max_hints_per_clue: 2
+  points_decay_percent: 0
+  session_timeout_minutes: 120
+
+# Clue Difficulty Settings
+difficulty_levels:
+  1:
+    name: "Beginner"
+    min_points: 10
+    max_points: 15
+    description: "Simple SELECT queries"
+  2:
+    name: "Beginner"
+    min_points: 15
+    max_points: 20
+    description: "SELECT with WHERE clauses"
+  3:
+    name: "Intermediate"
+    min_points: 20
+    max_points: 30
+    description: "Simple JOINs"
+  4:
+    name: "Intermediate"
+    min_points: 30
+    max_points: 40
+    description: "Multiple JOINs and filtering"
+  5:
+    name: "Advanced"
+    min_points: 40
+    max_points: 60
+    description: "Complex queries with aggregations"
+  6:
+    name: "Advanced"
+    min_points: 60
+    max_points: 100
+    description: "Expert-level queries"

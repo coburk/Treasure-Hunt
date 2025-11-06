@@ -1,0 +1,49 @@
+# Development and Testing Requirements
+# Install with: pip install -r requirements-dev.txt
+
+# Testing Framework
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-asyncio==0.21.1
+pytest-timeout==2.2.0
+pytest-mock==3.12.0
+
+# Code Quality and Linting
+pylint==3.0.3
+flake8==6.1.0
+black==23.12.1
+isort==5.13.2
+
+# Type Checking
+mypy==1.7.1
+types-requests==2.31.0.10
+
+# Code Coverage
+coverage==7.3.2
+
+# Testing Utilities
+mock==5.1.0
+faker==21.0.0
+factory-boy==3.3.0
+
+# Documentation
+sphinx==7.2.6
+sphinx-rtd-theme==2.0.0
+
+# Debugging
+ipdb==0.13.13
+pdb-plus==0.10.3
+
+# Code Analysis
+radon==6.0.1  # Code complexity analysis
+bandit==1.7.5  # Security linting
+
+# Performance Testing
+pytest-benchmark==4.0.0
+
+# Continuous Integration
+pre-commit==3.5.0
+
+# Development Utilities
+python-dotenv==1.0.0
+watchdog==3.0.0  # For auto-reload during development
